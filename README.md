@@ -4,6 +4,10 @@ Compass is an open-source, interactive self-coaching application. It guides indi
 
 ---
 
+## Fairground deployment
+
+The canonical deployed version is [Compass in Fairground](https://fg.prismism.com/x/ladder-play). The standalone Firebase instructions below are for maintaining this source app; the Fairground shell supplies shared Auth, Firestore snapshots, and Functions in production.
+
 ## What You Can Expect
 
 Working through Compass gives you a progressively richer picture of what actually matters to you and why. By the end of the full journey, you will have:
